@@ -1,0 +1,25 @@
+.git
+.gitignore
+.env
+.env.*
+!.env.example
+
+# Never ship local (Windows-built) dependency folders — installed fresh in the image instead
+/vendor
+/node_modules
+
+# Not needed in the container
+/tests
+/Documentation
+*.sql
+*.md
+storage/*.key
+storage/logs/*
+storage/framework/cache/*
+storage/framework/sessions/*
+storage/framework/views/*
+public/hot
+public/storage
+Homestead.json
+Homestead.yaml
+.phpunit.result.cache
